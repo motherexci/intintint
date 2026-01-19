@@ -1,0 +1,7 @@
+{
+  "name": "PressLogic Print Platform",
+  "description": "A high-end print house platform for standard and student document services, featuring automatic page analysis and volume-based pricing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
